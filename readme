@@ -1,0 +1,15 @@
+# Proyecto 3 - Ejercicios de programación en Python
+
+Este proyecto ha consistido en la resolcuión de distintos enunciados usando Python, poniendo en práctica los conceptos fundamentales del lenguaje. 
+
+A lo largo del desarrollo se han trabajado diferentes habilidades:
+En primer lugar, la creación de funciones básicas que permiten realizar operaciones sencillas como el conteo de caracteres en cadenas de texto y la manipulación de entradas del usuario mediante `input()`, incluyendo la eliminación de espacios en blanco.
+En segundo lugar también se ha trabajado el manejo de datos de entrada más complejos, aprendiendo a utilizar `split()` para introducir varios valores en una sola línea, así como la conversión de tipos de datos con `int()` y `float()` para poder realizar operaciones matemáticas correctamente. A partir de estos conocimientos se han implementado funciones como funciones lambda para realizar operaciones simples como el cálculo del resto de una división, incorporando además el manejo de errores como la división entre cero mediante estructuras `try/except`.
+
+El proyecto también ha incluido el trabajo con listas y estructuras de datos, realizando cálculos como el promedio de una lista de números, iterando sobre sus elementos mediante bucles y utilizando comprensión de listas para simplificar procesos. De igual forma, se han utilizado diccionarios para almacenar información estructurada, como el conteo de frecuencias de palabras o letras dentro de un texto, lo que ha permitido mejorar la capacidad de análisis y manipulación de datos.
+
+A nivel de diseño de código, se han creado funciones modulares que permiten dividir el programa en partes reutilizables, como contar palabras, reemplazar palabras o eliminar palabras dentro de un texto, todas ellas integradas en una función principal que permite seleccionar la operación a realizar según la opción introducida por el usuario.
+
+Además, se ha introducido la programación orientada a objetos mediante la creación de clases como Arbol y UsuarioBanco, donde se han definido atributos y métodos que simulan comportamientos reales, como el crecimiento de un árbol con tronco y ramas o la realización de operaciones bancarias entre usuarios, incluyendo transferencias, ingresos y retiradas de dinero con validación de condiciones.
+
+Por último, se han utilizado estructuras de control de flujo como if, elif y else para tomar decisiones dentro de los programas, así como el manejo de errores para garantizar la correcta ejecución del código en situaciones problemáticas. En conjunto, este proyecto ha permitido consolidar conocimientos esenciales de Python y mejorar la capacidad de resolver problemas mediante programación de forma estructurada y eficiente.
